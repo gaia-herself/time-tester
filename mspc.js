@@ -8,30 +8,17 @@ const { chromium } = require('playwright');
 const DIVIDER = '────────────────────────────────────────────────────────────────────────────────';
 
 const runBurnEnergy = require('./burn-energy.js');
-const runFashionMagazine = require('./fashion-magazine.js');
 const runSlotsEvent = require('./slots-event.js');
-const runFurnitureScript = require('./furniture.js');
-const runDailyTasks = require('./daily-tasks.js');
-const runBoyfriendKiss = require('./bfk.js');
-const runGuildShow = require('./guild-show.js');
 const runPetTraining = require('./pet-train.js');
-const runBridesmaids = require('./bridesmaids.js');
-const runParties = require('./parties.js');
-const runApartment = require('./apartment.js');
 const runTeleport = require('./teleport-activation.js');
 const runGifts = require('./gifts-activation.js');
-const runDuelFP = require('./duel-fp.js');
-const runClaimRewards = require('./claim-BPrewards.js');
-const runGuildAttack = require('./guild-attack.js');
 const runBattlePassChests = require('./battlepass-chests.js');
-const runStatsAndAchievements = require('./stats-and-achievements.js');
 const runAccountInfo = require('./account-info.js');
 const runTeleportLive = require('./tele-live.js');
 const runMemoryLive = require('./memory-live.js');
 const runMemoryActivation = require('./memory-activation.js');
 const runOutfitBuyer = require('./outfit-buyer.js');
 const runMapsEvent = require('./maps-event.js');
-const runDailyWheel = require('./daily-wheel.js');
 const runBlocksEvent = require('./blocks-event.js');
 const runPublisher = require('./publisher.js');
 const runCalendarEvent = require('./calendar-event.js');
@@ -85,15 +72,8 @@ const scripts = [
   { name: 'Publisher', fn: runPublisher, alwaysRun: true },
   { name: 'Outfit Buyer', fn: runOutfitBuyer, alwaysRun: true },
   { name: 'Outfit Follower', fn: runOutfitFollower, alwaysRun: true },
-  { name: 'Daily Wheel', fn: runDailyWheel, alwaysRun: true },
   { name: 'Calendar Event', fn: runCalendarEvent, alwaysRun: true },
   { name: 'Burn Energy', fn: runBurnEnergy, alwaysRun: true, skipWhenExtra: true },
-  { name: 'Claim Duel Rewards', fn: runClaimRewards, alwaysRun: true },
-  { name: 'Daily Tasks', fn: runDailyTasks, alwaysRun: true },
-  { name: 'Boyfriend Kiss', fn: runBoyfriendKiss, alwaysRun: true },
-  { name: 'Guild Attack', fn: runGuildAttack, alwaysRun: true },
-  { name: 'Guild Show', fn: runGuildShow, alwaysRun: true },
-  { name: 'Apartment Income', fn: runApartment, alwaysRun: true },
   { name: 'Slots Event', fn: runSlotsEvent, alwaysRun: true },
   { name: 'Maps Event', fn: runMapsEvent, alwaysRun: true },
   { name: 'Teleport Activation', fn: runTeleport, alwaysRun: true },
@@ -101,18 +81,11 @@ const scripts = [
   { name: 'Memory Live', fn: runMemoryLive, alwaysRun: true },
   { name: 'Memory Flashback', fn: runMemoryActivation, alwaysRun: false },
   { name: 'Blocks Event', fn: runBlocksEvent, alwaysRun: true },
-  { name: 'Furniture Script', fn: runFurnitureScript, alwaysRun: true },
-  { name: 'Stats and Achievements', fn: runStatsAndAchievements, alwaysRun: true },
 
-  /*{ name: 'Fashion Magazine', fn: runFashionMagazine, envKey: 'LP_FASHION_MAGAZINE_URL' },
-  { name: 'Maps Event', fn: runMapsEvent, envKey: 'LP_MAPS_URL' },
-  { name: 'Slots Event', fn: runSlotsEvent, envKey: 'LP_SLOTS_URL' },
-  { name: 'Parties', fn: runParties, alwaysRun: false },
-  { name: 'Pet Training', fn: runPetTraining, alwaysRun: false },
-  { name: 'Bridesmaids Tasks', fn: runBridesmaids, alwaysRun: false },
+  
+  /*{ name: 'Pet Training', fn: runPetTraining, alwaysRun: false },
   { name: 'Gifts Flashback', fn: runGifts, alwaysRun: false },
-  { name: 'Battle Pass Chests', fn: runBattlePassChests, alwaysRun: false }, //opens chests
-  { name: 'New Account', fn: runNewAccount, alwaysRun: false }, */
+  { name: 'Battle Pass Chests', fn: runBattlePassChests, alwaysRun: false }, //opens chests */
   { name: 'Account Info', fn: runAccountInfo, alwaysRun: true, skipWhenExtra: true },
 
 ];
