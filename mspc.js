@@ -23,6 +23,7 @@ const runBlocksEvent = require('./blocks-event.js');
 const runPublisher = require('./publisher.js');
 const runCalendarEvent = require('./calendar-event.js');
 const runOutfitFollower = require('./outfit-follower.js'); //reverting back
+const runSmallTasks = require('./small-tasks.js');
 
 
 
@@ -81,6 +82,7 @@ const scripts = [
   { name: 'Memory Live', fn: runMemoryLive, alwaysRun: true },
   { name: 'Memory Flashback', fn: runMemoryActivation, alwaysRun: false },
   { name: 'Blocks Event', fn: runBlocksEvent, alwaysRun: true },
+  { name: 'Small Tasks', fn: runSmallTasks, alwaysRun: true },
 
   
   /*{ name: 'Pet Training', fn: runPetTraining, alwaysRun: false },
